@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Route Inventory",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "module",
+      "method",
+      "path",
+      "route_file",
+      "handler",
+      "handler_file",
+      "middlewares",
+      "notes"
+    ],
+    "properties": {
+      "module": {
+        "type": "string",
+        "minLength": 1
+      },
+      "method": {
+        "type": "string",
+        "minLength": 1
+      },
+      "path": {
+        "type": "string",
+        "minLength": 1
+      },
+      "route_file": {
+        "type": "string",
+        "minLength": 1
+      },
+      "handler": {
+        "type": "string",
+        "minLength": 1
+      },
+      "handler_file": {
+        "type": "string",
+        "minLength": 1
+      },
+      "middlewares": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "notes": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}
